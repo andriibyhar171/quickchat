@@ -1,9 +1,5 @@
 # QuickChat 💬
 
-A lightweight, modern, and user-friendly real-time instant messaging web app powered by **Firebase Authentication** and **Firebase Realtime Database**.
-
----
-
 ## ✨ Features (v1.5.1)
 
 - ⚙️ **Settings Tab Organization & Header Streamlining (`v1.5.1`)**:
